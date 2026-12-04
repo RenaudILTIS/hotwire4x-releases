@@ -15,7 +15,7 @@ Website / Site : [hotwire4x.com](https://hotwire4x.com)
 | System / Système | File / Fichier |
 |---|---|
 | Windows 10 (1809+) / 11, 64-bit | `HotWire4X-Windows.exe` |
-| macOS 13 Ventura+, Apple Silicon (M1 and later / M1 et suivants) | `HotWire4X-macOS.dmg` |
+| macOS 14 Sonoma+, Apple Silicon (M1 and later / M1 et suivants) | `HotWire4X-macOS.dmg` |
 
 **Download the current version for your system from the website:**
 [EN](https://hotwire4x.com/go/download?lang=en) · [FR](https://hotwire4x.com/go/download?lang=fr).
